@@ -1,4 +1,4 @@
-# Hi, I'm Freddy 👋
+# Hi, I'm Freddy 👋 I’m a computer science student  with a strong interest in software engineering. I like building things from scratch and understanding the math behind them. My goal is to build large, reliable systems that solve real problems .
 
 ## Tech Stack
 
