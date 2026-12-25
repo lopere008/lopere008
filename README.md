@@ -39,9 +39,7 @@
 
 ## Projects
 
-- **[EasyLoan](https://github.com/lopere008/easyloan-pebco)** *(private)* — Loan management web platform built with Laravel, Tailwind CSS, and Vite.
 - **[License Plate Recognition](https://github.com/lopere008/License-plate-)** — Python prototype for Beninese license plate recognition using synthetic data and an SVM-based approach.
 - **[Search Engine (Grokking Algorithms)](https://github.com/lopere008/moteur-recherche)** — Small Python search engine built around an inverted index; CLI and unit tests are in place, persistence and relevance ranking are still in progress.
-- **Magazikn** *(local project)* — PHP/MySQL web app for store management (stock, clients, sales, dashboard).
 - **[Investment Calculator](https://github.com/lopere008/calculateur-investissement)** — Web tool to estimate investment growth with initial capital, monthly contributions, and a fixed annual rate.
 - **[Maths for Research](https://github.com/lopere008/maths-for-research)** — Personal logbook of numerical implementations of linear algebra and probability concepts in Python.
